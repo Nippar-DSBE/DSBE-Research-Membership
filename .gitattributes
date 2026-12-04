@@ -1,0 +1,3 @@
+# Preserve reviewed source, original third-party notices and manifest hashes.
+# Do not normalize upstream CRLF/LF bytes during Git registration.
+* -text

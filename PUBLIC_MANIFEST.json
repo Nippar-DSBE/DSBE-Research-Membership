@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "purpose": "Public information and terms only; no product code, private records or downloadable binaries.",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 153,
+      "sha256": "4872479e90f79a738b7dc479a143cf6289fcae7b4087b0a0ef596a1def48cf46"
+    },
+    {
+      "path": "CANCELLATION-AND-REFUNDS.md",
+      "bytes": 3546,
+      "sha256": "b1de083b1c7fadb4fcf674d1cb74603b689381cbe4579874ef0ab05c52795489"
+    },
+    {
+      "path": "DSBE-COMMERCIAL-LICENSE.md",
+      "bytes": 10953,
+      "sha256": "ef580f18f4dc51eb62b9bd9e95e7c62581d15f4137a1fe798548c5754052bbd7"
+    },
+    {
+      "path": "KNOWN_LIMITATIONS.md",
+      "bytes": 2118,
+      "sha256": "e851bcc650b715d5fc7e992defa03b9c7ddacbab5c828c411374b1a1d7b7b430"
+    },
+    {
+      "path": "LEGAL_DISCLOSURE.md",
+      "bytes": 6115,
+      "sha256": "3c323f1b5c39ba967f911c441d5a5d5f8797c5e810c75cf86e2da774a41161c4"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 524,
+      "sha256": "279d22dc17ebd8f1289093231b64aa3e9b24747c4b5e7af952565872192433f9"
+    },
+    {
+      "path": "MEMBERSHIP.md",
+      "bytes": 4140,
+      "sha256": "5fc36a6f614bddb150e4fa70b870f6423904702e7df2fabfe04d02d01c050d4d"
+    },
+    {
+      "path": "README.ja.md",
+      "bytes": 2692,
+      "sha256": "7d2d8a9e70ab7ea5dff5d3df365872e9b85e44e960732117cb2d4d14dcad1147"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6645,
+      "sha256": "f6ae89574e5250400a4a8fd056b386d940f9f60212592e0edeed05aedd5736d4"
+    }
+  ]
+}
