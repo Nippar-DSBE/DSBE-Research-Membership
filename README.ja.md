@@ -94,7 +94,11 @@ Mesh ModeとCAD Modeを搭載し、ポリゴンメッシュとCAD形状の両方
 
 ### デモ動画
 
-<!-- SPATIAL MODELING DEMO VIDEO -->
+<
+
+https://github.com/user-attachments/assets/c6eb00ab-6227-4cb2-8c1e-24e38a4a5a42
+
+>
 
 ### 主な機能
 
