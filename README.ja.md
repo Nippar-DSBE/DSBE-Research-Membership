@@ -36,7 +36,7 @@ GitHub SponsorsによるPrivate Repositoryへの自動招待設定は完了し�
 
 ### デモ動画
 
-<
+
 
 https://github.com/user-attachments/assets/00f5dfe4-e522-4053-ad1d-e729b8eae530
 
